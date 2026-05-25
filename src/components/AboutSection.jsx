@@ -55,7 +55,6 @@ export const AboutSection = () => {
         <div className="mt-20">
           <div className="section-heading mb-10">
             <p className="eyebrow">Experience</p>
-            <h2>Professional timeline with measurable engineering impact.</h2>
             <p>Recent work is emphasized first, with each role grouped by context, stack ownership, and the outcomes delivered.</p>
             <h2>Outcome-focused work timeline.</h2>
           </div>
