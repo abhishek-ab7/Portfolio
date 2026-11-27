@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://abhishek-saini.dev/sitemap.xml
+Sitemap: https://abhisheksaini.in/sitemap.xml

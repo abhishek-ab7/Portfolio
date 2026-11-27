@@ -1,0 +1,49 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="48" fill="#070B19"/>
+  <circle cx="990" cy="120" r="240" fill="#7C3AED" fill-opacity="0.24"/>
+  <circle cx="170" cy="700" r="250" fill="#06B6D4" fill-opacity="0.18"/>
+  <rect x="88" y="82" width="1024" height="636" rx="34" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <rect x="124" y="118" width="952" height="74" rx="20" fill="#111C32"/>
+  <text x="156" y="164" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="900">CollabDoc</text>
+  <text x="342" y="164" fill="#67E8F9" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700">Yjs CRDT · sub-50ms sync</text>
+  <circle cx="808" cy="155" r="16" fill="#7C3AED" stroke="#E9D5FF" stroke-width="2"/>
+  <circle cx="834" cy="155" r="16" fill="#0EA5E9" stroke="#BAE6FD" stroke-width="2"/>
+  <circle cx="860" cy="155" r="16" fill="#10B981" stroke="#A7F3D0" stroke-width="2"/>
+  <rect x="894" y="137" width="154" height="36" rx="18" fill="#10B981" fill-opacity="0.18" stroke="#34D399"/>
+  <text x="920" y="161" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800">3 live cursors</text>
+
+  <rect x="124" y="226" width="632" height="444" rx="26" fill="#111827" stroke="#334155"/>
+  <text x="160" y="276" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Q4 Architecture Specification</text>
+  <rect x="160" y="302" width="540" height="14" rx="7" fill="#334155"/>
+  <rect x="160" y="334" width="468" height="14" rx="7" fill="#334155"/>
+  <rect x="160" y="366" width="510" height="14" rx="7" fill="#1E293B"/>
+
+  <rect x="160" y="408" width="236" height="24" rx="6" fill="#7C3AED" fill-opacity="0.28" stroke="#A78BFA"/>
+  <rect x="394" y="400" width="3" height="38" fill="#A78BFA"/>
+  <rect x="394" y="378" width="84" height="22" rx="6" fill="#7C3AED"/>
+  <text x="406" y="393" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Abhishek</text>
+
+  <rect x="160" y="462" width="490" height="14" rx="7" fill="#334155"/>
+  <rect x="160" y="494" width="318" height="24" rx="6" fill="#06B6D4" fill-opacity="0.22" stroke="#22D3EE"/>
+  <rect x="476" y="486" width="3" height="38" fill="#22D3EE"/>
+  <rect x="476" y="464" width="76" height="22" rx="6" fill="#0891B2"/>
+  <text x="488" y="479" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Reviewer</text>
+
+  <rect x="160" y="556" width="556" height="78" rx="18" fill="#0B1220" stroke="#1E293B"/>
+  <text x="184" y="590" fill="#94A3B8" font-family="monospace" font-size="15">Y.applyUpdate(ydoc, binaryDelta)  // conflict-free merge</text>
+  <text x="184" y="616" fill="#34D399" font-family="monospace" font-size="14">Socket.io room: doc_94f2 · Redis pub/sub · 28ms RTT</text>
+
+  <rect x="786" y="226" width="290" height="444" rx="26" fill="#111827" stroke="#334155"/>
+  <text x="816" y="276" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800">Version history</text>
+  <rect x="816" y="308" width="230" height="84" rx="16" fill="#1E1B4B" stroke="#7C3AED"/>
+  <text x="834" y="338" fill="#F3E8FF" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">v24 · Current snapshot</text>
+  <text x="834" y="364" fill="#C4B5FD" font-family="Inter, Arial, sans-serif" font-size="13">Diff persisted · PostgreSQL</text>
+  <rect x="816" y="410" width="230" height="84" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="834" y="440" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">v23 · API schema added</text>
+  <text x="834" y="466" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="13">Attribution: Abhishek</text>
+  <rect x="816" y="512" width="230" height="84" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="834" y="542" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">v22 · Initial draft</text>
+  <text x="834" y="568" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="13">One-click restore ready</text>
+  <rect x="816" y="614" width="230" height="34" rx="17" fill="#7C3AED" fill-opacity="0.22" stroke="#8B5CF6"/>
+  <text x="862" y="636" fill="#DDD6FE" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Restore v23 snapshot</text>
+</svg>

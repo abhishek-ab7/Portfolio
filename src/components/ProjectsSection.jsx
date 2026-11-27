@@ -11,10 +11,10 @@ export const ProjectsSection = () => {
           <p>Each case study explains the problem, stack rationale, architecture, challenges, and measurable impact.</p>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <article key={project.id} className="premium-card group flex h-full flex-col overflow-hidden text-left lg:first:col-span-2">
-              <div className="relative h-56 overflow-hidden border-b border-border lg:first:h-72">
+            <article key={project.id} className="premium-card group flex h-full flex-col overflow-hidden text-left">
+              <div className="relative h-56 overflow-hidden border-b border-border">
                 <img src={project.image} alt={`${project.title} product screenshot`} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-linear-to-t from-background/80 via-transparent to-transparent" />
                 <div className="absolute left-4 top-4 rounded-full border border-primary/30 bg-background/80 px-3 py-1 text-xs font-medium text-primary backdrop-blur">

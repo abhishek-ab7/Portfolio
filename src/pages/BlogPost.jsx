@@ -6,6 +6,11 @@ import { Footer } from "@/components/Footer";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 const content = {
+  "yjs-crdt-collabdoc-architecture": [
+    "Represent each collaborative document as a Yjs CRDT shared type so concurrent edits from multiple clients converge deterministically without last-write-wins data loss.",
+    "Exchange compact binary Yjs state vectors and awareness cursors inside document-scoped Socket.io rooms, achieving sub-50ms update propagation.",
+    "Persist diff-based change logs and snapshots with per-user attribution in PostgreSQL so teams can inspect history and restore any previous state in one click.",
+  ],
   "socketio-chat-architecture": [
     "Start with authenticated REST APIs for login and conversation history, then layer Socket.IO on top for live delivery.",
     "Persist messages in MongoDB before or alongside socket emission so reconnecting users can recover conversation state.",

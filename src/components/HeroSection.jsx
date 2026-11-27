@@ -29,15 +29,15 @@ export const HeroSection = () => {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="#projects" className="cosmic-button inline-flex items-center justify-center gap-2">
-              View case studies <ArrowRight className="h-4 w-4" />
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <a href="#projects" className="cosmic-button inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm">
+              View case studies <ArrowRight className="h-4 w-4 shrink-0" />
             </a>
-            <a href={profile.resume} download className="secondary-button inline-flex items-center justify-center gap-2">
-              Download resume <Download className="h-4 w-4" />
+            <a href={profile.resume} download className="secondary-button inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm">
+              Download resume <Download className="h-4 w-4 shrink-0" />
             </a>
-            <a href={`mailto:${profile.email}`} className="ghost-button inline-flex items-center justify-center gap-2">
-              Email me <Mail className="h-4 w-4" />
+            <a href={`mailto:${profile.email}`} className="ghost-button inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm">
+              Email me <Mail className="h-4 w-4 shrink-0" />
             </a>
           </div>
 
@@ -61,11 +61,11 @@ export const HeroSection = () => {
               <span className="ml-2">candidate-profile.json</span>
             </div>
             <pre className="overflow-x-auto text-sm leading-7 text-foreground/90"><code>{`{
-  "focus": "Full-stack engineering",
-  "systems": ["commerce", "chat", "location"],
-  "backend": ["REST", "JWT", "Socket.IO"],
-  "database": ["MongoDB", "SQL fundamentals"],
-  "proof": "case studies + live demos + GitHub"
+  "focus": "Full-stack & real-time systems",
+  "systems": ["CRDT docs", "AI productivity", "Kanban PMS", "CRM"],
+  "backend": ["Next.js 16", "Node.js", "Socket.io", "BullMQ", "RBAC"],
+  "database": ["PostgreSQL", "Redis", "MongoDB", "Supabase"],
+  "proof": "case studies + live demos + CI/CD"
 }`}</code></pre>
           </div>
 

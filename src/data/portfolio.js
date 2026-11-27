@@ -2,120 +2,179 @@ export const profile = {
   name: "Abhishek Saini",
   role: "Full-Stack Software Engineer",
   headline:
-    "I build secure full-stack products, AI-assisted productivity tools, realtime systems, and scalable internal platforms with production-minded architecture.",
-  location: "Roorkee, Uttarakhand, India",
-  availability: "Open to SDE, Full-Stack, and MERN opportunities",
+    "I build real-time collaborative systems, AI-assisted productivity platforms, and scalable monorepo backends with production-minded architecture.",
+  location: "Dehradun / Roorkee, Uttarakhand, India",
+  availability: "Open to SDE & Full-Stack Software Engineer opportunities",
   email: "abhishek79saini@gmail.com",
   phone: "+91 79068 28283",
+  website: "https://abhisheksaini.in",
   github: "https://github.com/abhishek-ab7",
   linkedin: "https://www.linkedin.com/in/abhishek79saini/",
   resume: "/Abhishek-Saini-Resume.pdf",
-  stack: ["Next.js", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Supabase", "Redis", "Docker"],
+  stack: ["Next.js 16", "React.js", "TypeScript", "Node.js", "PostgreSQL", "Redis", "Socket.io", "Yjs (CRDT)", "Docker"],
 };
 
 export const proofMetrics = [
-  { value: "300+", label: "DSA problems solved", detail: "LeetCode + Codeforces practice" },
-  { value: "5", label: "production-style builds", detail: "CRM, PMS, AI habits, commerce, and realtime systems" },
-  { value: "10K+", label: "daily API requests supported", detail: "Redis-backed CRM API caching work" },
-  { value: "80%", label: "automated test coverage target", detail: "Jest/Vitest CI pipeline experience" },
+  { value: "10K+", label: "daily users & API reads", detail: "Bluestock IPO dashboard (10K+ DAU) & Redis CRM APIs (10K+ req/day)" },
+  { value: "85%", label: "API latency reduction", detail: "Slashed CRM response times 800ms → 120ms & cut DB load by 65%" },
+  { value: "80%", label: "CI/CD test coverage", detail: "GitHub Actions (Jest/Vitest), deployment cut 45 min → 8 min" },
+  { value: "Top 1%", label: "CodeChef Starters 67", detail: "Rank 128 / 15,931 globally · 6th Place Manthan Hackathon" },
+];
+
+export const education = {
+  institution: "COER University",
+  degree: "B.Tech in Computer Science",
+  period: "Aug 2022 – Jun 2026",
+  location: "Roorkee, Uttarakhand",
+  gpa: "7.94 / 10.0",
+};
+
+export const achievements = [
+  {
+    title: "Rank 128 / 15,931 in CodeChef Starters 67",
+    detail: "Top 1% globally in competitive algorithmic programming.",
+  },
+  {
+    title: "6th Place — Manthan 2022 National Hackathon",
+    detail: "Built a personalised travel platform with an integrated AI chatbot.",
+  },
 ];
 
 export const capabilities = [
   {
+    title: "Real-time & CRDT systems",
+    summary: "Conflict-free collaborative editing with Yjs CRDTs, Socket.io presence rooms, BullMQ job queues, and Redis Pub/Sub.",
+    proof: "Delivered sub-50ms CRDT sync in CollabDoc, real-time Kanban collaboration, and live geolocation streams.",
+    tools: ["Yjs (CRDT)", "Socket.io", "WebSockets", "Redis Pub/Sub", "BullMQ"],
+  },
+  {
     title: "Full-stack product delivery",
-    summary: "Next.js and React interfaces backed by Node/Express APIs, authentication, dashboards, and database-backed workflows.",
-    proof: "Used in CRM, project-management, AI productivity, commerce, and chat products.",
-    tools: ["Next.js", "React", "Node.js", "Express", "PostgreSQL", "MongoDB"],
+    summary: "Next.js 16 and React.js applications backed by TurboRepo monorepos, Node.js/Express APIs, and PostgreSQL/MongoDB.",
+    proof: "Shipped CRM, collaborative document editor, AI productivity, Kanban PMS, and fintech IPO dashboards.",
+    tools: ["Next.js 16", "React.js", "TypeScript", "Node.js", "Express.js", "TurboRepo"],
   },
   {
-    title: "Real-time systems",
-    summary: "Event-driven features for chat, live location tracking, realtime subscriptions, and high-read workflow dashboards.",
-    proof: "Built live messaging, geolocation broadcast flows, and Supabase realtime product interactions.",
-    tools: ["Socket.IO", "WebSockets", "Supabase Realtime", "Leaflet", "Geolocation API"],
+    title: "High-throughput APIs & RBAC",
+    summary: "Redis caching layers, granular JWT + custom middleware RBAC, PostgreSQL triggers, and optimized database schemas.",
+    proof: "Cut CRM API latency by 85% (800ms → 120ms) and database load by 65% under 10K+ daily requests.",
+    tools: ["Redis", "PostgreSQL", "JWT", "RBAC", "REST APIs", "Supabase"],
   },
   {
-    title: "Secure API architecture",
-    summary: "JWT-protected routes, granular RBAC, role-aware admin flows, input validation plans, and separation of controller/service concerns.",
-    proof: "Applied across CRM, project-management, commerce, and messaging projects.",
-    tools: ["JWT", "RBAC", "REST", "Middleware", "Protected Routes"],
-  },
-  {
-    title: "Engineering documentation",
-    summary: "Dockerized environments, CI/CD, case studies, setup notes, API maps, and tradeoff explanations that make implementation decisions auditable.",
-    proof: "Reduced onboarding and deployment friction with containerized workflows and automated checks.",
-    tools: ["Docker", "Podman", "GitHub Actions", "Jest", "Vitest"],
+    title: "DevOps, testing & CI/CD",
+    summary: "Containerized environments with Docker/Podman and automated GitHub Actions pipelines running Jest, Vitest, and Playwright.",
+    proof: "Achieved 80% code coverage and reduced deployment time from 45 minutes to 8 minutes.",
+    tools: ["Docker", "Podman", "GitHub Actions", "Jest", "Vitest", "Linux"],
   },
 ];
 
 export const projects = [
   {
+    id: "collabdoc",
+    title: "CollabDoc — Realtime Collaborative Document Editor",
+    eyebrow: "CRDT · Yjs · Socket.io · PostgreSQL",
+    role: "Full-stack realtime systems developer",
+    description:
+      "A real-time collaborative document editing SaaS platform built in a Turborepo monorepo with Next.js 16, TipTap, Yjs CRDTs, standalone Socket.io, Redis, and PostgreSQL.",
+    problem:
+      "Concurrent document editors lose data or overwrite work when naive last-write-wins sync is used, cursor presence lags, or teams lack auditable diff-based version history.",
+    impact:
+      "Implemented CRDT-based conflict-free sync via Yjs with sub-50ms update propagation and zero data loss, unlimited live collaborators via Socket.io rooms, and one-click PostgreSQL version restoration.",
+    image: "/projects/collabdoc.svg",
+    tags: ["Next.js 16", "Yjs (CRDT)", "Socket.io", "PostgreSQL", "TypeScript", "Redis", "Prisma"],
+    demoUrl: "https://realtime-collaborative-document-edi.vercel.app",
+    githubUrl: "https://github.com/abhishek-ab7/Realtime-Collaborative-Document-Editor",
+    slug: "/projects/collabdoc",
+    stackWhy: [
+      ["Yjs (CRDT) + TipTap", "Conflict-free replicated data types guarantee deterministic convergence across simultaneous edits with sub-50ms propagation."],
+      ["Standalone Socket.io + Redis", "Dedicated Node.js/Express WebSocket server with room-scoped presence awareness and Redis caching/scaling."],
+      ["Next.js 16 + Turborepo", "Separates the App Router frontend from the Socket.io backend while sharing Zod schemas, permissions, and yjs-utils packages."],
+      ["PostgreSQL + Prisma", "Stores full diff-based change logs, per-user attribution, granular document permissions, and restorable version snapshots."],
+    ],
+    architecture: [
+      "Turborepo monorepo cleanly separates the Next.js 16 web app, standalone Socket.io server, database Prisma layer, shared Zod schemas, and yjs-utils.",
+      "Custom Yjs socket provider exchanges compact binary CRDT updates and awareness state over Socket.io rooms with sub-50ms propagation.",
+      "Live presence broadcasts real-time cursor positions, user avatars, and online collaborator indicators per document room.",
+      "PostgreSQL persists a diff-based change log with per-user attribution, enabling one-click restoration to any previous document state.",
+    ],
+    challenges: [
+      ["Simultaneous edits causing conflicts or data loss", "Replaced naive text-diff overwrites with Yjs CRDT state vectors so concurrent edits merge deterministically."],
+      ["Presence and cursor chatter at scale", "Scoped Socket.io rooms per document and separated ephemeral Yjs awareness updates from durable PostgreSQL writes."],
+      ["Safe rollback without losing audit context", "Engineered persistent PostgreSQL version snapshots with diff-based change logs and per-user attribution for one-click restore."],
+    ],
+    endpoints: ["GET /api/documents", "POST /api/documents/:id/versions", "POST /api/documents/:id/restore", "socket: yjs-sync", "socket: awareness-update"],
+    schema: ["User", "Document", "Permission", "DocumentVersion", "PresenceSession"],
+  },
+  {
     id: "habitflow",
     title: "HabitFlow — AI-Powered Productivity Platform",
-    eyebrow: "AI · Gamification · Supabase",
+    eyebrow: "Local-First · AI · Gamification · Supabase",
     role: "Full-stack AI product developer",
     description:
-      "An AI-assisted habit platform that generates personalized schedules, tracks progress, and motivates users with XP, levels, streaks, and realtime feedback.",
+      "A full-featured habit, task, and goal management platform built on a local-first architecture with offline support, conflict resolution, background sync, and Gemini AI scheduling.",
     problem:
-      "Users often abandon habit tools when setup feels manual, progress feedback is delayed, or habit tracking lacks motivation loops.",
-    impact: "Integrated Gemini AI to reduce setup time by 40% and engineered gamification flows designed to improve 7-day retention from 22% to 68%.",
+      "Users abandon productivity apps when offline usage breaks state, onboarding requires manual setup, or daily tracking lacks engaging feedback loops.",
+    impact:
+      "Engineered a real-time gamification engine (XP, Levels, Streaks, Achievements, Leaderboards) with Supabase Realtime and PostgreSQL, boosting 7-day retention by 3× (22% → 68%).",
     image: "/projects/habitflow.svg",
-    tags: ["Next.js", "TypeScript", "Gemini AI", "Supabase", "@dnd-kit", "Tailwind"],
-    demoUrl: "https://habit-flow-ochre-two.vercel.app/",
+    tags: ["Next.js", "TypeScript", "Gemini AI", "Supabase", "PostgreSQL", "@dnd-kit"],
+    demoUrl: "https://habitflow.tech",
     githubUrl: "https://github.com/abhishek-ab7/HabitFlow",
     slug: "/projects/habitflow",
     stackWhy: [
-      ["Next.js + TypeScript", "Typed full-stack product surface for habit dashboards, onboarding flows, and production-ready routing."],
-      ["Gemini AI", "Personalized habit schedule generation that reduces blank-page setup friction for new users."],
-      ["Supabase", "Database triggers and realtime subscriptions for XP, levels, streaks, and progress updates."],
-      ["@dnd-kit", "Accessible drag-and-drop interactions with optimistic UI updates across desktop and mobile."],
+      ["Local-First Architecture", "Supports offline habit/task updates with conflict resolution and background synchronization when connectivity returns."],
+      ["Gemini AI", "Generates personalized habit schedules from user goals, reducing initial setup friction."],
+      ["Supabase Realtime + PostgreSQL", "Multi-device syncing and database-backed triggers powering XP, Levels, Streaks, Achievements, and Leaderboards."],
+      ["Next.js + TypeScript", "End-to-end typed product surface with accessible @dnd-kit drag-and-drop and optimistic UI."],
     ],
     architecture: [
-      "Next.js renders onboarding, routine planning, habit boards, and progress dashboards.",
-      "Gemini-powered flows transform user goals into personalized habit schedules.",
-      "Supabase persists habits, completions, XP, levels, streaks, and profile state.",
-      "Realtime subscriptions and optimistic updates keep progress feedback fast during drag-and-drop and completion actions.",
+      "Local-first client store captures habit, task, and goal mutations immediately for instant offline-ready responsiveness.",
+      "Background sync engine reconciles local changes with Supabase PostgreSQL using deterministic conflict resolution.",
+      "Gemini AI transforms user objectives into structured, editable daily routines.",
+      "Supabase Realtime subscriptions and PostgreSQL triggers drive live XP, Levels, Streaks, Achievements, and Leaderboards across devices.",
     ],
     challenges: [
-      ["AI output must feel immediately useful", "Constrain prompts around user goals and transform generated schedules into editable habit objects."],
-      ["Gamification requires consistent state", "Use database-backed completion and streak logic so XP, levels, and retention loops stay reliable."],
-      ["Drag-and-drop can feel sluggish", "Apply optimistic UI updates and keep interactions responsive with sub-50 ms feedback targets."],
+      ["Offline edits conflicting across devices", "Implemented local-first mutation queues with background synchronization and conflict resolution against Supabase."],
+      ["Retaining users past the first week", "Built a real-time gamification loop (XP, Levels, Streaks, Achievements, Leaderboards) that lifted 7-day retention 3× (22% → 68%)."],
+      ["Drag-and-drop responsiveness", "Paired @dnd-kit with optimistic UI state updates for sub-50ms interaction feedback."],
     ],
     endpoints: ["POST /api/ai/generate-schedule", "GET /habits", "POST /habit-completions", "supabase: realtime changes", "PATCH /routines/:id"],
-    schema: ["Profile", "Habit", "Routine", "HabitCompletion", "XPEvent", "Streak"],
+    schema: ["Profile", "Habit", "Goal", "HabitCompletion", "XPEvent", "Achievement", "Leaderboard"],
   },
   {
     id: "project-management-system",
-    title: "Nexus Project Management System",
-    eyebrow: "PMS · Auth · Messaging",
+    title: "Project Management System",
+    eyebrow: "Kanban · Socket.io · BullMQ · PostgreSQL",
     role: "Full-stack platform developer",
     description:
-      "A premium project-management system for modern teams with kanban boards, task lists, subtasks, realtime messaging, local attachments, and self-hosted persistence.",
+      "A Kanban and sprint planning platform with real-time collaborative board editing via Socket.io, optimistic UI conflict resolution, Zustand state, and a BullMQ notification engine.",
     problem:
-      "Teams need one secure workspace for project planning, messaging, task ownership, and file-backed collaboration without depending on a third-party backend platform.",
-    impact: "Built a self-hosted PMS architecture with PostgreSQL, Prisma, Auth.js, optimized Next.js App Router flows, and local attachment storage for team autonomy.",
+      "Distributed teams miss task deadlines when Kanban boards go stale across tabs, concurrent drag-and-drop edits collide, or deadline alerts rely on manual polling.",
+    impact:
+      "Built collaborative drag-and-drop sprint boards with optimistic UI and designed a PostgreSQL triggers + BullMQ notification engine reducing missed task deadlines by an estimated 40%.",
     image: "/projects/nexus-pms.svg",
-    tags: ["Next.js 15", "TypeScript", "PostgreSQL", "Prisma", "Auth.js", "Tailwind"],
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Socket.io", "Zustand", "BullMQ"],
+    demoUrl: "https://nexus-pms-jade.vercel.app/",
     githubUrl: "https://github.com/abhishek-ab7/Product_management_system",
     slug: "/projects/project-management-system",
     stackWhy: [
-      ["Next.js App Router", "Server-first routing and optimized UI delivery for dashboards, kanban boards, task details, and messaging views."],
-      ["PostgreSQL + Prisma", "Relational project, task, membership, message, and attachment models with type-safe data access."],
-      ["Auth.js", "Secure authentication with GitHub and email providers for team workspace access."],
-      ["Local file storage", "Attachment support that keeps files and message metadata under self-hosted infrastructure control."],
+      ["Next.js + Zustand", "Fast App Router workspace with lean Zustand client stores for responsive Kanban columns and sprint boards."],
+      ["Socket.io", "Real-time collaborative board editing with optimistic UI updates and conflict resolution across concurrent users."],
+      ["PostgreSQL Triggers + BullMQ", "Event-driven notification engine dispatching reliable background email and in-app deadline reminders."],
+      ["TypeScript", "Shared contracts across board mutations, socket payloads, and job queue workers."],
     ],
     architecture: [
-      "Next.js app workspace renders project dashboards, boards, task lists, subtasks, and messaging screens.",
-      "Auth.js manages secure sessions and provider-based login for team members.",
-      "Prisma coordinates PostgreSQL models for users, projects, memberships, tasks, subtasks, messages, and attachments.",
-      "Local upload storage supports message attachments and user files with deploy-time persistence considerations.",
+      "Next.js renders Kanban boards, sprint backlogs, task detail drawers, and team notification feeds.",
+      "Zustand + optimistic UI apply drag-and-drop card moves immediately while Socket.io broadcasts updates to collaborators.",
+      "PostgreSQL triggers capture task assignments and approaching deadlines, enqueueing jobs into BullMQ.",
+      "BullMQ workers process email and in-app notification delivery reliably with retries.",
     ],
     challenges: [
-      ["Project tools need trustworthy authorization", "Model users, memberships, roles, and project access checks close to server actions and API boundaries."],
-      ["Messaging needs durable context", "Store message metadata and attachment references in PostgreSQL while keeping files in local upload storage."],
-      ["Complex task state can sprawl", "Separate kanban, task-list, subtask, and detail flows into typed data models and reusable workspace UI."],
+      ["Concurrent drag-and-drop board collisions", "Combined optimistic UI updates with Socket.io reconciliation and server-authoritative ordering in PostgreSQL."],
+      ["Preventing missed sprint deadlines", "Wired PostgreSQL triggers directly to BullMQ job queues for timely email and in-app alerts, cutting missed deadlines by ~40%."],
+      ["Keeping complex board state predictable", "Centralized board, filter, and sprint slices in Zustand to minimize unnecessary component re-renders."],
     ],
-    endpoints: ["GET /projects", "POST /tasks", "PATCH /tasks/:id", "POST /messages", "POST /uploads"],
-    schema: ["User", "Project", "Membership", "Task", "Subtask", "Message", "Attachment"],
+    endpoints: ["GET /api/projects", "POST /api/tasks", "PATCH /api/tasks/reorder", "socket: board-update", "bullmq: notifications"],
+    schema: ["User", "Project", "Sprint", "Task", "NotificationJob", "Membership"],
   },
   {
     id: "ecommerce",
@@ -226,34 +285,34 @@ export const projects = [
 
 export const skillGroups = [
   {
+    title: "Languages",
+    skills: ["TypeScript", "JavaScript", "C++", "SQL"],
+    evidence: "Type-safe full-stack engineering in Next.js/Node.js, relational SQL modeling, and C++ competitive programming.",
+  },
+  {
     title: "Frontend Engineering",
-    skills: ["Next.js", "React", "TypeScript", "Redux", "Tailwind CSS", "HTML5", "CSS3"],
-    evidence: "Built AI productivity, PMS, CRM, storefront, chat, admin, and dashboard flows with reusable components and stateful interactions.",
+    skills: ["Next.js 16", "React.js", "Redux", "Zustand", "Tailwind CSS", "D3.js", "Chart.js", "HTML5", "CSS3"],
+    evidence: "Built CollabDoc, HabitFlow, Kanban PMS, CRM interfaces, and Bluestock's IPO tracking dashboard (10K+ DAU).",
   },
   {
-    title: "Backend APIs",
-    skills: ["Node.js", "Express", "REST APIs", "JWT", "RBAC", "Middleware"],
-    evidence: "Implemented auth, products, orders, payment verification, messages, RBAC, caching, and realtime coordination endpoints.",
+    title: "Backend & Realtime",
+    skills: ["Node.js", "Express.js", "REST APIs", "WebSockets", "Socket.io", "Yjs (CRDT)", "BullMQ", "Redis Pub/Sub"],
+    evidence: "Engineered sub-50ms CRDT sync, RBAC middleware, BullMQ notification queues, and high-read CRM endpoints.",
   },
   {
-    title: "Realtime & Browser APIs",
-    skills: ["Socket.IO", "WebSockets", "Supabase Realtime", "Geolocation API", "Leaflet", "@dnd-kit"],
-    evidence: "Designed event flows for private chat, live location broadcasting, realtime subscriptions, and fast drag-and-drop interactions.",
+    title: "Databases & Caching",
+    skills: ["PostgreSQL", "MongoDB", "Redis", "Supabase", "Prisma"],
+    evidence: "Built Redis caching cutting latency 85% (800ms → 120ms), PostgreSQL triggers/version logs, and Supabase Realtime engines.",
   },
   {
-    title: "Data & Persistence",
-    skills: ["PostgreSQL", "Prisma", "MongoDB", "Redis", "Supabase", "Schema Design"],
-    evidence: "Modeled users, projects, tasks, messages, habits, streaks, products, orders, payments, conversations, and cache-heavy CRM API flows.",
+    title: "DevOps & Tools",
+    skills: ["Docker", "Podman", "GitHub Actions (CI/CD)", "Git", "Postman", "Linux (Fedora/Ubuntu)"],
+    evidence: "Established GitHub Actions CI/CD with Jest/Vitest (80% coverage, deploy time 45m → 8m) and containerized workflows.",
   },
   {
-    title: "DevOps & Workflow",
-    skills: ["Docker", "Podman", "Git", "GitHub Actions", "Postman", "Linux"],
-    evidence: "Containerized development and production environments, documented API workflows, and wired automated checks into CI/CD pipelines.",
-  },
-  {
-    title: "Problem Solving",
-    skills: ["C++", "JavaScript", "TypeScript", "SQL", "DSA"],
-    evidence: "Ranked 128 out of 15,931 participants in CodeChef Starters 67 and placed 6th in Manthan 2022.",
+    title: "Problem Solving & CS",
+    skills: ["DSA", "CodeChef Top 1%", "Manthan Hackathon 6th", "TurboRepo", "Jest / Vitest"],
+    evidence: "Rank 128 / 15,931 in CodeChef Starters 67 (top 1% globally) and 6th Place at Manthan 2022 National Hackathon.",
   },
 ];
 
@@ -261,41 +320,44 @@ export const experience = [
   {
     role: "Full-Stack Developer",
     company: "Ispecia Technologies Pvt Ltd.",
-    period: "Nov 2025 – Present",
+    period: "November 2025 – Present",
     location: "Dehradun, Uttarakhand",
     bullets: [
-      "Architected a scalable monorepo for an internal CRM platform using TurboRepo, separating the Next.js frontend and Node.js/Express backend services for improved maintainability and faster frontend deployments.",
-      "Dockerized development and production environments using multi-stage Docker and Podman builds, reducing developer onboarding from 2 days to 2 hours and eliminating environment inconsistencies across a four-member team.",
-      "Implemented a Redis-based caching layer for high-read CRM APIs handling 10K+ requests daily, reducing average response time from 800ms to 120ms and cutting database load by 65%.",
-      "Designed and developed a granular Role-Based Access Control (RBAC) system using JWT and custom middleware to securely manage Admin, Manager, and User access.",
-      "Established a CI/CD pipeline using GitHub Actions with automated testing (Jest/Vitest), achieving 80% code coverage and reducing deployment time from 45 minutes to 8 minutes.",
+      "Architected a scalable monorepo CRM platform (TurboRepo) separating Next.js frontend and Node.js/Express backend — enabling independent deploys and reducing cross-team merge conflicts by ~60%.",
+      "Built a Redis caching layer for high-read CRM APIs (10K+ req/day); slashed average response time 800ms → 120ms (85% improvement) and cut DB load by 65%.",
+      "Designed granular RBAC system (JWT + custom middleware) managing Admin / Manager / User access, enforcing least-privilege across all sensitive CRM endpoints.",
+      "Established CI/CD with GitHub Actions (Jest/Vitest); achieved 80% code coverage and reduced deployment time from 45 min → 8 min.",
     ],
   },
   {
-    role: "Software Development Engineer (SDE) Intern",
-    company: "Bluestock Fintech",
-    period: "Mar 2025 – Apr 2025",
-    location: "Remote",
+    role: "SDE Intern",
+    company: "Bluestock Fintech Pvt Ltd.",
+    period: "March 2025 – April 2025",
+    location: "Pune, Maharashtra",
     bullets: [
-      "Contributed to fintech-facing web workflows with attention to maintainability, state handling, and reliable UI behavior.",
-      "Practiced production collaboration habits: readable commits, issue-focused implementation, and iterative delivery.",
-      "Strengthened full-stack debugging by tracing frontend states through API responses and user-facing outcomes.",
+      "Built production-grade IPO tracking dashboard in React.js with Chart.js + D3.js — serving real-time market data to 10K+ daily active users.",
+      "Optimised rendering via React.memo / useMemo; cut unnecessary re-renders by 35% and improved initial load time 2.8s → 2.2s (21% faster).",
     ],
   },
   {
-    role: "Full-Stack Web Development Intern",
+    role: "Full-Stack Development Intern",
     company: "Microdot Tech Aspire Solutions (P) Ltd.",
-    period: "Jun 2023 – Aug 2023",
-    location: "Noida, UP",
+    period: "June 2023 – August 2023",
+    location: "Noida, Uttar Pradesh",
     bullets: [
-      "Built responsive web interfaces and integrated application features across client and server concerns.",
-      "Applied Git-based collaboration, component decomposition, and reusable UI patterns in project delivery.",
-      "Improved practical understanding of API integration, deployment readiness, and full-stack feature ownership.",
+      "Engineered MERN-stack apps with MongoDB schema optimisation and JWT-secured REST APIs across a 5-member team — drove 20% UX satisfaction increase and 10% engagement boost.",
     ],
   },
 ];
 
 export const engineeringNotes = [
+  {
+    slug: "/blog/yjs-crdt-collabdoc-architecture",
+    title: "Conflict-free CRDT sync with Yjs & PostgreSQL",
+    summary: "How Yjs binary state vectors, Socket.io presence rooms, and PostgreSQL diff snapshots power sub-50ms collaboration.",
+    tags: ["Yjs (CRDT)", "Socket.io", "PostgreSQL"],
+    readTime: "6 min read",
+  },
   {
     slug: "/blog/socketio-chat-architecture",
     title: "Designing Socket.IO flows for private chat",
@@ -309,13 +371,6 @@ export const engineeringNotes = [
     summary: "A walkthrough of pending orders, payment verification, admin status changes, and failure states.",
     tags: ["Razorpay", "Orders", "REST APIs"],
     readTime: "6 min read",
-  },
-  {
-    slug: "/blog/live-location-system-design",
-    title: "Building a live location tracking system",
-    summary: "Design notes for geolocation permissions, event throttling, marker state, and map rendering.",
-    tags: ["Geolocation", "Leaflet", "Realtime"],
-    readTime: "4 min read",
   },
 ];
 

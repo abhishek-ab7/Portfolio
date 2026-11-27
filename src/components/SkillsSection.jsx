@@ -2,7 +2,7 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { skillGroups } from "@/data/portfolio";
 
-const categories = ["All", "Frontend", "Backend", "Realtime", "Data", "Workflow", "Problem"];
+const categories = ["All", "Languages", "Frontend", "Backend", "Databases", "DevOps", "Problem"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("All");

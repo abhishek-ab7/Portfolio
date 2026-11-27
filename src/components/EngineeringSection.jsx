@@ -26,7 +26,7 @@ export const EngineeringSection = () => {
               <h3 className="text-2xl font-bold">System architecture pattern</h3>
             </div>
             <div className="grid gap-3 text-sm md:grid-cols-4">
-              {["React UI", "REST API", "Auth + Realtime", "MongoDB"].map((node, index) => (
+              {["Next.js / React", "Node & Express", "CRDT / Socket.io", "PostgreSQL + Redis"].map((node, index) => (
                 <div key={node} className="rounded-2xl border border-border bg-background/70 p-4 text-center">
                   <p className="font-mono text-xs text-primary">0{index + 1}</p>
                   <p className="mt-2 font-semibold">{node}</p>
